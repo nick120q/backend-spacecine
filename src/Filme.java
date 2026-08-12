@@ -1,29 +1,46 @@
 import java.time.LocalDate;
 public class Filme {
-    public int id;
-    public String titulo;
-    public GeneroFilme genero;
-    public int duracao;
-    public String idioma;
-    public String sinopse;
-    public String distribuidora;
-    public LocalDate estreia;
-    public String elenco;
+    private int id;
+    private String titulo;
+    private GeneroFilme genero;
+    private int duracao;
+    private String idioma;
+    private String sinopse;
+    private String distribuidora;
+    private LocalDate estreia;
+    private String elenco;
 
-    // CONSTRUTOR VAZIO!!!!!!!
-    public Filme(){
+    public String getTitulo(){
+        return titulo;
     }
 
-    // CONSTRUTOR COM ARGUMENTOS!!!!!!!
-    public Filme(int id, String titulo, GeneroFilme genero, int duracao, String idioma, String sinopse, String distribuidora, LocalDate estreia, String elenco) {
-        this.id = id;
+    public void setTitulo(String titulo){
         this.titulo = titulo;
-        this.genero = genero;
-        this.duracao = duracao;
-        this.idioma = idioma;
-        this.sinopse = sinopse;
-        this.distribuidora = distribuidora;
-        this.estreia = estreia;
-        this.elenco = elenco;
     }
+
+    public int getDuracao(){
+        return duracao;
+    }
+
+    public void setDuracao(int duracao) {
+        if (duracao < 0) {
+            IO.println("Duracao invalida");
+        } else {
+            this.duracao = duracao;
+        }
+    }
+    public LocalDate getEstreia(){
+        return estreia;
+    }
+
+    public void setEstreia(LocalDate estreia){
+        this.estreia = estreia;
+    }
+
+
 }
+
+
+
+
+
